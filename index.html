@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kabu</title>
+<meta name="theme-color" content="#64ff6b">
+<link rel="icon" href="mark-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="mark-180.png">
+<style>
+  /* The placeholder: the one green, and the KABU the owner drew, with its fade, across the width at the foot of the screen,
+     as at the foot of every page of the site. 16 points at the sides and under it on a phone, 24 from 720 wide. */
+  html, body { margin:0; background:#64ff6b; }
+  body { display:flex; flex-direction:column; justify-content:flex-end; min-height:100vh; min-height:100svh; }
+  h1 { margin:0; padding:0 max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+  h1 img { display:block; width:100%; height:auto; }
+  @media (min-width:720px) { h1 { padding:0 max(24px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(24px, env(safe-area-inset-left, 0px)); } }
+</style>
+</head>
+<body>
+<h1><img src="kabu.svg" width="2048" height="582" alt="Kabu"></h1>
+</body>
+</html>
